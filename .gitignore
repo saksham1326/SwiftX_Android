@@ -30,8 +30,6 @@ obj/
 *.keystore
 keystore.properties
 secrets.properties
-google-services.json
-firebase-*.json
 
 # Kotlin/Java generated metadata
 .kotlin/
