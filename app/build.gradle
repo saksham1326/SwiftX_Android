@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' version '8.12.2' }
+android {
+    namespace 'app.swiftx.wallet'
+    compileSdk 35
+    defaultConfig { applicationId 'app.swiftx.wallet'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+}
+
+dependencies {
+    implementation 'androidx.biometric:biometric:1.1.0'
+}

@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local Android SDK configuration
+local.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Native build artifacts
+obj/
+
+# Signing and private configuration
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+google-services.json
+firebase-*.json
+
+# Kotlin/Java generated metadata
+.kotlin/
+out/
+bin/
+
+# Test and profiling output
+test-results/
+reports/
+*.hprof
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
